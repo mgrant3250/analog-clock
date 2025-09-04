@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+:root{
+    --rotationhours: 50;
+    --rotationminutes: 0;
+    --rotationseconds: 0;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+}
+
+.clock{
+    background-color: #FFFFFF;
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    border: 10px solid black;
+    position: relative;
+    
+}
+
+.secondshand{
+    position: absolute;
+    top: 9%;
+    left: 49.5%;
+    height: 41%;
+    width: 2px;
+    background-color: red;
+    border-radius: 50%;
+    transform-origin: bottom;
+    transform: rotate(calc(var(--rotationseconds) * 1deg));
+    z-index: 2;
+    
+    
+}
+
+.minuteshand{
+    position: absolute;
+    top: 5%;
+    left: 49.5%;
+    height: 45%;
+    width: 4px;
+    background-color: black;
+    border-radius: 50%;
+    transform-origin: bottom;
+    transform: rotate(calc(var(--rotationminutes) * 1deg));
+    z-index: 1;
+    
+    
+}
+
+.hourshand{
+    position: absolute;
+    top: 15%;
+    left: 49.5%;
+    height: 35%;
+    width: 8px;
+    background-color: black;
+    border-radius: 50%;
+    transform-origin: bottom;
+    transform: rotate(calc(var(--rotationhours) * 1deg));
+    z-index: 1;
+    
+    
+}
+
+.clock .number{
+    height: 100%;
+    width: 100%;
+    text-align: center;
+}
+
+.number{
+    position: absolute;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.one{
+    transform: rotate(30deg);
+}
+
+.two{
+    transform: rotate(60deg);
+}
+
+
+.three{
+    transform: rotate(90deg);
+}
+
+.four{
+    transform: rotate(120deg);
+}
+
+.five{
+   transform: rotate(150deg);
+}
+
+.six{
+    transform: rotate(180deg);
+}
+
+.seven{
+  transform: rotate(210deg);
+}
+
+.eight{
+    transform: rotate(240deg);
+
+}
+
+.nine{
+   transform: rotate(270deg);
+}
+
+.ten{
+    transform: rotate(300deg);
+}
+
+.eleven{
+   transform: rotate(330deg);
+}
+
+
+
